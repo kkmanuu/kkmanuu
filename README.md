@@ -6,7 +6,7 @@
     
 🎓 I’m a Computer Science graduate with hands-on experience in exploratory data analysis, machine learning, computer vision, and statistics 💻. I am also a Full-Stack Web Developer 🌐. My research interests include Computer Vision, Geometric Machine Learning, and Group Theory ✨.
  
-🔭 I graduated from Microverse, an online training school where I coded 8 hours a day remotely with other developers.          
+🔭 I graduated from Microverse, an online training school where I coded 8 hours a day remotely with other developers.           
 
 🚀 Currently working as a Software Engineer Fellow at Headstarter AI  . 
 
