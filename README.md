@@ -24,7 +24,7 @@
 - ✅ Remote or On-site opportunities  
 
 📩 Reach me: **kipngenoemmanuel479@gmail.com**
-
+ 
 ---
 
 <h3 align="center">A Dedicated and Skilled Full-Stack Developer from Kenya 🇰🇪</h3>
